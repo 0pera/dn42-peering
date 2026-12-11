@@ -140,9 +140,9 @@
 },{
     "name": "sidereal",
     "as_num": "4242422016",
-    "end_point": "sin1.dn42.sidereal.ca",
+    "end_point": "hkg1.dn42.sidereal.ca",
     "end_point_port": "23077",
-    "public_key": "V9+Lxlqn3scNI7hkULY3NsHbI/s1weObxLy0R2SLQjI=",
+    "public_key": "TL2QDOwyiDkuhoQ3XZX2tGVbf24zdyNuwOUNcfF1Niw=",
     "ipv6-link-local_remote": "fe80::2016",
     "ipv6-link-local_local": "fe80::3077",
     "mp_bgp": true
